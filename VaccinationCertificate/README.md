@@ -7,7 +7,7 @@ Version: 0.0.1
 Description of a COVID-19 Vaccination Certificate.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.COVID19/VaccinationCertificate/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.COVID19/VaccinationCertificate/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.COVID19/blob/master/VaccinationCertificate/doc/spec.md)
 

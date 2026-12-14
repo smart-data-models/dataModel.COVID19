@@ -9,7 +9,7 @@ EU Digital Covid Certificate version 1.3.0 adapted to work with NGSI standard by
 This data model is an adaptation of the EU proof of vaccination version 1.3.0. More info at [https://ec.europa.eu/health/sites/default/files/ehealth/docs/vaccination-proof_interoperability-guidelines_en.pdf](https://ec.europa.eu/health/sites/default/files/ehealth/docs/vaccination-proof_interoperability-guidelines_en.pdf). The adaptation adds two mandatory attributes to be compabtible with NGSI standard, id and type.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.COVID19/EUProofOfVaccination/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.COVID19/EUProofOfVaccination/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.COVID19/blob/master/EUProofOfVaccination/doc/spec.md)
 

@@ -23,9 +23,9 @@ EUProofOfVaccination:
             type: Property
       description: Unique identifier of the entity
       x-ngsi:
-        type: Property
+        type: Relationship
     nam:
-      description: 'Surname(s), forename(s) - in that order'
+      description: Surname(s), forename(s) - in that order
       properties:
         fn:
           description: Surname. The surname or primary name(s) of the person addressed in the certificate
@@ -34,7 +34,7 @@ EUProofOfVaccination:
           x-ngsi:
             type: Property
         fnt:
-          description: 'Standardised surname. The surname(s) of the person, transliterated ICAO 9303'
+          description: Standardised surname. The surname(s) of the person, transliterated ICAO 9303
           maxLength: 80
           pattern: ^[A-Z<]*$
           type: string
@@ -47,7 +47,7 @@ EUProofOfVaccination:
           x-ngsi:
             type: Property
         gnt:
-          description: 'Standardised forename. The forename(s) of the person, transliterated ICAO 9303'
+          description: Standardised forename. The forename(s) of the person, transliterated ICAO 9303
           maxLength: 80
           pattern: ^[A-Z<]*$
           type: string
@@ -68,8 +68,8 @@ EUProofOfVaccination:
             x-ngsi:
               type: Property
           co:
-            description: 'Country of Vaccination / Test, ISO 3166 alpha-2 where possible'
-            pattern: "[A-Z]{1,10}"
+            description: Country of Vaccination / Test, ISO 3166 alpha-2 where possible
+            pattern: '[A-Z]{1,10}'
             type: string
             x-ngsi:
               type: Property
@@ -118,8 +118,8 @@ EUProofOfVaccination:
             x-ngsi:
               type: Property
           co:
-            description: 'Country of Test, ISO 3166 alpha-2 where possible'
-            pattern: "[A-Z]{1,10}"
+            description: Country of Test, ISO 3166 alpha-2 where possible
+            pattern: '[A-Z]{1,10}'
             type: string
             x-ngsi:
               type: Property
@@ -191,8 +191,8 @@ EUProofOfVaccination:
             x-ngsi:
               type: Property
           co:
-            description: 'Country of Vaccination / Test, ISO 3166 alpha-2 where possible'
-            pattern: "[A-Z]{1,10}"
+            description: Country of Vaccination / Test, ISO 3166 alpha-2 where possible
+            pattern: '[A-Z]{1,10}'
             type: string
           dn:
             description: 'Dose Number. Dose Number / Total doses in Series: positive integer'
@@ -239,7 +239,7 @@ EUProofOfVaccination:
       minItems: 1
       type: array
     ver:
-      description: 'Schema version. Version of the schema, according to Semantic versioning (ISO, https://semver.org/ version 2.0.0 or newer)'
+      description: Schema version. Version of the schema, according to Semantic versioning (ISO, https://semver.org/ version 2.0.0 or newer)
       pattern: ^\d+.\d+.\d+$
       type: string
       x-ngsi:
@@ -249,8 +249,8 @@ EUProofOfVaccination:
     - type
   type: object
   x-derived-from: https://github.com/ehn-dcc-development/ehn-dcc-schema/blob/release/1.3.0/DCC.combined-schema.json
-  x-disclaimer: 'Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2022 Contributors to Smart Data Models Program'
+  x-disclaimer: Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2023 Contributors to Smart Data Models Program
   x-license-url: https://github.com/smart-data-models/dataModel.COVID19/blob/master/EUProofOfVaccination/LICENSE.md
   x-model-schema: https://smart-data-models.github.io/dataModel.COVID19/EUProofOfVaccination/schema.json
-  x-model-tags: 'EU, COVID19'
+  x-model-tags: EU, COVID19
   x-version: 0.0.1
