@@ -1,52 +1,114 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    EUProofOfVaccination: 
-      $ref: "https://smart-data-models.github.io/dataModel.COVID19/EUProofOfVaccination/model.yaml#/EUProofOfVaccination"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.COVID19/EUProofOfVaccination/swagger.yaml
 info:
-  description:  |
-    EU Digital Covid Certificate version 1.3.0 adapted to work with NGSI standard by Smart Data Models Program
   title: EUProofOfVaccination
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - EUProofOfVaccination
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.COVID19/EUProofOfVaccination/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.COVID19/EUProofOfVaccination/examples/example-normalized.jsonld"
+  description: EU Digital Covid Certificate version 1.3.0 adapted to work with NGSI standard by Smart Data Models Program
+  version: 0.0.1
+externalDocs:
+  description: EUProofOfVaccination data model
+  url: https://github.com/smart-data-models/dataModel.COVID19/tree/master/EUProofOfVaccination
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getEUProofOfVaccinationEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - EUProofOfVaccination
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/EUProofOfVaccination'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.COVID19/EUProofOfVaccination/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:1234:ABCD
+                    type: EUProofOfVaccination
+                    dob: '1964-01-01'
+                    nam:
+                      fn: Smith-Jones
+                      fnt: SMITH<JONES
+                      gn: Charles Edward
+                      gnt: CHARLES<EDWARD
+                    v:
+                    - tg: '840539006'
+                      vp: '1119349007'
+                      mp: EU/1/20/1507
+                      ma: ORG-100031184
+                      dn: 1
+                      sd: 2
+                      dt: '2021-06-11'
+                      co: NL
+                      is: Ministry of Health Welfare and Sport
+                      ci: URN:UVCI:01:NL:DADFCC47C7334E45A906DB12FD859FB7#1
+                    ver: 1.3.0
+                    '@context':
+                    - https://smart-data-models.github.io/dataModel.COVID19/context.jsonld
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.COVID19/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.COVID19/EUProofOfVaccination/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:1234:ABCD
+                    type: EUProofOfVaccination
+                    dob:
+                      type: Property
+                      value:
+                        '@type': date-time
+                        '@value': '1964-01-01'
+                    nam:
+                      type: Property
+                      value:
+                        fn: Smith-Jones
+                        fnt: SMITH<JONES
+                        gn: Charles Edward
+                        gnt: CHARLES<EDWARD
+                    t:
+                      type: Property
+                      value:
+                      - tg: '840539006'
+                        tt: LP6464-4
+                        nm: ELITechGroup, SARS-CoV-2 ELITe MGB® Kit
+                        sc: '2021-06-11T17:30:00Z'
+                        tr: '260415000'
+                        tc: Example Test Corp, Big City
+                        co: NL
+                        is: Ministry of Health Welfare and Sport
+                        ci: URN:UVCI:01:NL:DADFCC47C7334E45A906DB12FD859FB7#1
+                    ver:
+                      type: Property
+                      value: 1.3.0
+                    '@context':
+                    - https://smart-data-models.github.io/dataModel.COVID19/context.jsonld
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.COVID19/master/context.jsonld
+components:
+  schemas:
+    EUProofOfVaccination:
+      $ref: https://smart-data-models.github.io/dataModel.COVID19/EUProofOfVaccination/model.yaml#/EUProofOfVaccination
